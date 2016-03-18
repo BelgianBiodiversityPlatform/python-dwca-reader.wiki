@@ -11,3 +11,4 @@
 
 2) According to the Reference Guide to the XML Descriptor File, Archives without metafiles are composed of a single CSV file (and possibly a metadata file). No more details are given concerning the CSV file, so the reader is left with the job of guessing the CSV dialect (not too difficult to guess) and the file encoding (impossible to guess correctly 100% of the time)
 
+3) According to the standard, the default metadata filename is EML.xml (uppercase). In practice, many archives use eml.xml (lowercase). This hasn't cause any issue yet because the metafile was explicitly specify, but this lowercase/uppercase thing (and how it should work on case-sensitive filesystems) should ideally be clarified.
